@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#05070d" />
+  <title>Chain Ghost Lattice</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="hero">
+      <p class="eyebrow">Onchain pulse atlas</p>
+      <h1>Chain Ghost Lattice</h1>
+      <p class="lede">A static dashboard that turns event bursts into an eerie heatmap of social momentum and token chatter.</p>
+      <div class="stats" aria-label="Network snapshot">
+        <article><span>Ghost density</span><strong id="ghostDensity">--</strong></article>
+        <article><span>Signal drift</span><strong id="signalDrift">--</strong></article>
+        <article><span>Chatter bloom</span><strong id="chatterBloom">--</strong></article>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Heat lattice</h2>
+        <button id="reroll" type="button">Recast pulse</button>
+      </div>
+      <div id="grid" class="grid" aria-label="Event heatmap"></div>
+    </section>
+
+    <section class="panel split">
+      <div>
+        <h2>Haunting feed</h2>
+        <ul id="feed" class="feed"></ul>
+      </div>
+      <div class="legend">
+        <h2>Intensity key</h2>
+        <div class="key-row"><span class="swatch low"></span><span>Faint murmurs</span></div>
+        <div class="key-row"><span class="swatch med"></span><span>Rising chatter</span></div>
+        <div class="key-row"><span class="swatch high"></span><span>Event burst</span></div>
+        <p>Each tile is synthetic but deterministic enough to feel like a live market afterimage.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
